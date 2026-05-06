@@ -15,7 +15,7 @@
     "classnames": "^2.5.1",
     "lucide-react": "^0.539.0",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1",
+    "react-dom": "^19.2.6",
     "react-ga4": "^2.1.0",
     "react-helmet-async": "^3.0.0",
     "react-router-dom": "^7.13.1"
@@ -24,7 +24,7 @@
     "@eslint/js": "^9.33.0",
     "@tailwindcss/postcss": "^4.2.1",
     "@types/react": "^19.1.10",
-    "@types/react-dom": "^19.1.7",
+    "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.0.0",
     "autoprefixer": "^10.4.27",
     "eslint": "^9.33.0",
